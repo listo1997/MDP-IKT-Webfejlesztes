@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Farkas Péter | MPD Squad</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../style.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-md navbar-light bg-white border-bottom">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html"><img class="logo-kep" src="../kepek/logo.png" alt="MPD Squad logó"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Csapat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="milan.html">Pethő Milán</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gellert.html">Dénes Gellért</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="peter.html">Farkas Péter</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4 flex-grow-1">
+        <section class="bg-dark text-white rounded p-4 mb-3">
+            <div class="d-flex flex-wrap align-items-center gap-4">
+                <div class="avatar avatar-nagy rounded-circle bg-primary text-white d-flex justify-content-center align-items-center fw-bold">FP</div>
+                <div>
+                    <h1>Farkas Péter</h1>
+                    <span class="badge bg-primary">Dizájner</span>
+                </div>
+            </div>
+        </section>
+
+        <p class="small text-muted">Szerkesztési jegyzet: a HTML-ben a „SAJÁT SZÖVEG” megjegyzések jelölik, mit kell átírnod. Ezt a sort töröld a beadás előtt.</p>
+
+        <section class="card mb-4" id="bemutatkozas">
+            <div class="card-body">
+                <h2>Saját bemutatkozás</h2>
+                <!-- SAJÁT SZÖVEG: válaszolj a kérdésekre a saját szavaiddal -->
+                <dl>
+                    <dt>Merre lakom?</dt>
+                    <dd>Hatvanban lakom.</dd>
+                    <dt>Miért a Neumannt választottam?</dt>
+                    <dd>Mert az informatika és a kreatív munka együtt is működik, és itt mindkettőre van lehetőség.</dd>
+                    <dt>Miben vagyok a legjobb?</dt>
+                    <dd>A vizuális tervezésben vagyok a legjobb: színek, tipográfia, rendezett elrendezés.</dd>
+                    <dt>Mivel támogatom a csapatot?</dt>
+                    <dd>Én készítem el a Figma drótvázat, és figyelek rá, hogy a kész oldal egységes legyen.</dd>
+                    <dt>Önéletrajzi elemek</dt>
+                    <dd>Eddigi munkahely: grafikai gyakornok (1 év). Nyelvtudás: angol középfok. Érdeklődés: UI/UX, fotózás.</dd>
+                </dl>
+                <div class="border-start border-warning border-4 ps-3">
+                    <h3 class="h5">In English</h3>
+                    <!-- SAJÁT SZÖVEG: angol rövid bemutatkozás -->
+                    <p class="mb-0">Hi, I'm Péter. I come from Hatvan and I love design. In our team I make the Figma wireframe and keep the look consistent.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card mb-4" id="szakmai">
+            <div class="card-body">
+                <h2>Szakmai tartalom</h2>
+                <!-- SAJÁT SZÖVEG: mit tanultál, mit tudsz, milyen részt készítettél a projektben -->
+                <p>Elsajátítottam a Figma alapjait: kereteket, komponenseket, auto layoutot. A drótvázat a HTML-szerkezettel összhangban tervezem, hogy a megvalósítás egyszerű legyen.</p>
+                <p>Ezekkel foglalkoztam:</p>
+                <ul class="mb-0">
+                    <li>Figma</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Színek és tipográfia</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card mb-4" id="elerhetoseg">
+            <div class="card-body">
+                <h2>Elérhetőség</h2>
+                <p>Írj nekem üzenetet az alábbi űrlapon.</p>
+                <div class="row">
+                    <form class="col-lg-8" action="#" method="post">
+                        <div class="mb-3">
+                            <label class="form-label" for="nev">Név</label>
+                            <input class="form-control" type="text" id="nev" name="nev" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="email">E-mail</label>
+                            <input class="form-control" type="email" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="tel">Telefonszám</label>
+                            <input class="form-control" type="tel" id="tel" name="tel">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="uzenet">Üzenet</label>
+                            <textarea class="form-control" id="uzenet" name="uzenet" rows="5" required></textarea>
+                        </div>
+                        <button class="btn btn-primary" type="submit">Üzenet küldése</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <a class="btn btn-outline-primary" href="../index.html">Vissza a csapat oldalára</a>
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <div class="container">MPD Squad · IKT projektmunka · BMSZC Neumann János Informatikai Technikum, esti képzés</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
