@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dénes Gellért | Nullpointer csapat</title>
+    <link href="../style.css" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="../index.html" aria-label="Nullpointer csapat – kezdőlap">
+                <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+                    <rect width="40" height="40" rx="11" fill="#2f5bea"/>
+                    <path d="m14 13-6 7 6 7m12-14 6 7-6 7" fill="none" stroke="#f2b705" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+                    <circle cx="20" cy="20" r="3" fill="white"/>
+                </svg>
+                <span class="logo-name">Null<span class="logo-accent">pointer</span></span>
+            </a>
+            <nav>
+                <ul class="menu">
+                    <li><a href="../index.html">Csapat</a></li>
+                    <li><a href="milan.html">Pető Milán</a></li>
+                    <li><a href="gellert.html" class="aktiv">Dénes Gellért</a></li>
+                    <li><a href="peter.html">Farkas Péter</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="box dark">
+            <div class="profile">
+                <div class="avatar lg">DG</div>
+                <div>
+                    <h1>Dénes Gellért</h1>
+                    <span class="role developer">Fejlesztő</span>
+                </div>
+            </div>
+        </section>
+
+        <p class="edit-note">Szerkesztési jegyzet: a HTML-ben a „SAJÁT SZÖVEG” megjegyzések jelölik, mit kell átírnod. Ezt a sort töröld a beadás előtt.</p>
+
+        <section class="box" id="bemutatkozas">
+            <h2>Saját bemutatkozás</h2>
+            <!-- SAJÁT SZÖVEG: válaszolj a kérdésekre a saját szavaiddal -->
+            <dl>
+                <dt>Merre lakom?</dt>
+                <dd>Budapesten lakom.</dd>
+                <dt>Miért a Neumannt választottam?</dt>
+                <dd>Mert gyakorlatorientált képzés, és jó hírű informatikai technikum a környéken.</dd>
+                <dt>Miben vagyok a legjobb?</dt>
+                <dd>A CSS-ben és a hibakeresésben vagyok a legjobb: ha valami nem úgy jelenik meg, ahogy kell, megtalálom az okát.</dd>
+                <dt>Mivel támogatom a csapatot?</dt>
+                <dd>Én készítem el a közös stíluslapot és a reszponzív működést.</dd>
+                <dt>Önéletrajzi elemek</dt>
+                <dd>Eddigi munkahely: nincs. Nyelvtudás: angol alapfok. Érdeklődés: hálózatok, backend, játékok.</dd>
+            </dl>
+            <div class="lang">
+                <h3>In English</h3>
+                <!-- SAJÁT SZÖVEG: angol rövid bemutatkozás -->
+                <p>Hi, I'm Gellért. I live in Budapest and I like fixing things. In this project I build the responsive layout.</p>
+            </div>
+        </section>
+
+        <section class="box" id="szakmai">
+            <h2>Szakmai tartalom</h2>
+            <!-- SAJÁT SZÖVEG: mit tanultál, mit tudsz, milyen részt készítettél a projektben -->
+            <p>Megtanultam a CSS box modelt, a flexboxot és a média lekérdezéseket. A böngésző fejlesztői eszközeivel keresem meg a megjelenési hibákat.</p>
+            <p>Ezekkel foglalkoztam:</p>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Reszponzív megjelenés</li>
+                <li>Hibakeresés</li>
+            </ul>
+        </section>
+
+        <section class="box" id="elerhetoseg">
+            <h2>Elérhetőség</h2>
+            <p>Írj nekem üzenetet az alábbi űrlapon.</p>
+            <form action="#" method="post">
+                <div>
+                    <label for="nev">Név</label>
+                    <input type="text" id="nev" name="nev" required>
+                </div>
+                <div>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="tel">Telefonszám</label>
+                    <input type="tel" id="tel" name="tel">
+                </div>
+                <div>
+                    <label for="uzenet">Üzenet</label>
+                    <textarea id="uzenet" name="uzenet" required></textarea>
+                </div>
+                <button class="btn" type="submit">Üzenet küldése</button>
+            </form>
+        </section>
+
+        <a class="btn outline" href="../index.html">Vissza a csapat oldalára</a>
+    </main>
+
+    <footer>
+        <div class="container">Nullpointer csapat · IKT projektmunka · BMSZC Neumann János Informatikai Technikum, esti képzés</div>
+    </footer>
+</body>
+</html>
